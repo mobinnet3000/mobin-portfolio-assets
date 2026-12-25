@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "1.0.0",
+  "updated_at": "2026-12-25",
+  "identity": {
+    "full_name_en": "Mobin Bastani",
+    "full_name_fa": "مبین باستانی",
+    "location": "Tehran, Iran",
+    "timezone": "Asia/Tehran",
+    "email": "mobinnet3000@gmail.com",
+    "phone": "09337799756",
+    "headline": "Turning factory machines into smart, data-driven systems | Industrial Automation & R&D Engineer (PLC, HMI, VFD, IIoT) | SolidWorks, Embedded & Python/AI | Bridging Mechanical Engineering & Software",
+    "core_thesis_fa": "بیشتر از آن چیزی که بشود فکرش را کرد، می‌توان کامپیوتر و کدنویسی را به مکانیک نزدیک کرد؛ مرز اتصال این دو اتوماسیون صنعتی است و باید همه داده‌های صنعت ما ثبت و تحلیل شوند.",
+    "core_thesis_en": "Software and mechanical engineering belong much closer together than most teams assume. Industrial automation is the real bridge, and every machine on the shop floor should generate usable data."
+  },
+  "links": {
+    "portfolio_3d": "https://ba3tani.ir",
+    "resume_bilingual": "https://mobin.ba3tani.ir/",
+    "linkedin": "https://www.linkedin.com/in/mobin-bastani/",
+    "github": "https://github.com/mobinnet3000",
+    "github_resume_repo": "https://github.com/mobinnet3000/resume",
+    "github_assets_repo": "https://github.com/mobinnet3000/mobin-portfolio-assets",
+    "publication_civilica": "https://civilica.com/doc/1447281"
+  },
+  "brand": {
+    "handle": "@mobin-bastani",
+    "domain": "ba3tani.ir",
+    "palettes": {
+      "formal_resume": {
+        "primary": "#6941c6",
+        "primary_dark": "#4d2d99",
+        "accent": "#f28c28",
+        "paper": "#ffffff",
+        "ink": "#171522"
+      },
+      "dark_portfolio": {
+        "background": "#0d0d0d",
+        "primary": "#f78b1c",
+        "secondary": "#f4ce23"
+      }
+    },
+    "assets": {
+      "portrait_formal": "assets/portraits/me.png",
+      "avatar_illustrated": "assets/portraits/avatar.png",
+      "linkedin_banner": "assets/banners/linkedin-banner.png",
+      "banner_master_16x9": "assets/banners/linkedin-banner-master-16x9.jpg",
+      "favicon_svg": "assets/icons/favicon.svg",
+      "favicon_ico": "assets/icons/favicon.ico"
+    }
+  },
+  "experience": [
+    {
+      "role": "R&D Engineer / R&D Specialist",
+      "company": "Linkran Industrial Group (Saze Paydar Elahiyeh)",
+      "period": "Aug 2025 – Present",
+      "location": "Tehran, Iran",
+      "highlights": [
+        "Designed and built a Smart Hot Plate end to end (SolidWorks CAD parts & assembly, fabrication, wiring, component selection, ESP firmware, PID control, testing, calibration).",
+        "Co-developed a Vibration Damper Test System using Piezo sensors and Arduino for real-time DAQ and hardware validation.",
+        "Modernized factory machinery control systems with PLCs, HMIs, and VFDs while building production-line data logging and Python data-processing workflows.",
+        "Built, debugged, and commissioned mechanical, electrical, and embedded/IoT prototypes and lab equipment."
+      ]
+    },
+    {
+      "role": "Freelance Industrial Automation Engineer",
+      "company": "Self-employed",
+      "period": "Apr 2024 – Present",
+      "location": "Remote / On-site",
+      "highlights": [
+        "PLC-based industrial automation across Siemens (TIA Portal, WinCC), Delta (WPLSoft, ISPSoft, DOPSoft), Allen-Bradley, Fatec, and Codesys.",
+        "HMI interfaces, industrial electrical control panels, VFD/inverter setups, and motor/motion control.",
+        "Industrial protocols (Modbus RTU/TCP, RS232/RS485, Ethernet/IP, CAN, MQTT) and IIoT dashboards with ESP32 and Node-RED."
+      ]
+    },
+    {
+      "role": "Freelance Full Stack Developer",
+      "company": "Self-employed",
+      "period": "Jun 2023 – Present",
+      "location": "Remote",
+      "highlights": [
+        "Cross-platform mobile apps with Flutter (Dart, Riverpod, Firebase).",
+        "Backend REST APIs using Python, Django, Django REST Framework, FastAPI, and SQL.",
+        "Modern web apps and dashboards with Next.js, React, TypeScript, Tailwind CSS, Three.js, plus AI/ML and monitoring integrations."
+      ]
+    },
+    {
+      "role": "Python & Cybersecurity Instructor",
+      "company": "Student Research Center, Isfahan Province (Najafabad)",
+      "period": "2023 – 2024",
+      "location": "Isfahan, Iran",
+      "highlights": [
+        "Designed and delivered hands-on training courses in Python programming and Cybersecurity fundamentals."
+      ]
+    },
+    {
+      "role": "Industrial Automation & Electrical Engineer",
+      "company": "Fazilat Mechatronics Gostar Jam",
+      "period": "Jan 2021 – Jan 2024",
+      "location": "Isfahan, Iran (On-site)",
+      "highlights": [
+        "4-person founding engineering team building production-line machinery and industrial electrical systems.",
+        "Programmed, debugged, and upgraded Siemens and Delta PLC systems and HMI screens.",
+        "Designed and wired industrial control panels, circuits, inverters/VFDs, and motion equipment from concept to commissioning."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Amirkabir University of Technology (Tehran Polytechnic)",
+      "degree": "B.Sc. Manufacturing & Production Engineering",
+      "period": "Sep 2022 – Sep 2026"
+    },
+    {
+      "institution": "Payame Noor University (Tehran North)",
+      "degree": "B.Sc. Computer Engineering",
+      "note": "Side mention only"
+    },
+    {
+      "institution": "National Organization for Development of Exceptional Talents (NODET / Sampad)",
+      "degree": "High School Diploma, Mathematics & Physics"
+    }
+  ],
+  "honors": [
+    {
+      "title": "Gold Medal — India Invention & Innovation Competition (INEX 2021)",
+      "year": 2021,
+      "description": "Team project developing Matrix-based server infrastructure."
+    }
+  ],
+  "publications": [
+    {
+      "title": "Dimensional Study of Ultrasound Devices and Introduction of an Ultrasonic Kit",
+      "title_fa": "بررسی ابعاد دستگاه‌های التراسوند و معرفی کیت التراسونیک",
+      "venue": "6th International Conference on Applied Research in Science and Engineering",
+      "year": 2022,
+      "url": "https://civilica.com/doc/1447281"
+    }
+  ],
+  "organizations": [
+    "Iranian Society of Mechanical Engineers (ISME)",
+    "Iranian Society of Engineers (ISEE)",
+    "Iran Informatics Society",
+    "Computer Society of Iran"
+  ],
+  "certifications": [
+    {
+      "title": "Introduction to TensorFlow for Artificial Intelligence, Machine Learning, and Deep Learning",
+      "issuer": "DeepLearning.AI (Coursera)",
+      "issued": "May 2023",
+      "url": "https://coursera.org/share/8be5ca99f81e643b380fb901c0a95f67"
+    },
+    {
+      "title": "Using Python to Access Web Data",
+      "issuer": "University of Michigan (Coursera)",
+      "issued": "May 2023",
+      "url": "https://coursera.org/share/1eadee6a5883e2e70a09107be9a72c2c"
+    },
+    {
+      "title": "Python Data Structures",
+      "issuer": "University of Michigan (Coursera)",
+      "issued": "May 2023",
+      "url": "https://coursera.org/share/5d582ed175f8266cdb1cf83830f2b1e5"
+    },
+    {
+      "title": "Programming for Everybody (Getting Started with Python)",
+      "issuer": "University of Michigan (Coursera)",
+      "issued": "May 2023",
+      "url": "https://coursera.org/share/1cd0d799c3b6adff131ce6c37290bb01"
+    }
+  ],
+  "languages": [
+    { "language": "Persian", "proficiency": "Native" },
+    { "language": "English", "proficiency": "C1 (Full Professional)" },
+    { "language": "German", "proficiency": "B1 (Limited Working)" }
+  ],
+  "skills": {
+    "pinned_top_3": [
+      "Industrial Automation",
+      "PLC Programming",
+      "Python (Programming Language)"
+    ],
+    "mechanical_and_manufacturing": [
+      "Mechanical Design", "SolidWorks", "Hydraulic Circuit Design", "PowerMill",
+      "CNC Programming", "G-code / M-code", "MATLAB", "R&D", "AutoCAD", "CATIA",
+      "Abaqus", "SolidWorks Simulation", "SolidCAM", "CIMCO", "Pneumatics", "Plastic Injection"
+    ],
+    "industrial_automation": [
+      "PLC", "Siemens TIA Portal", "WinCC", "Delta (WPLSoft / ISPSoft / DOPSoft)",
+      "HMI", "Ladder Logic", "Factory I/O", "PID Control", "VFD / Inverter", "SCADA",
+      "Allen-Bradley", "Fatec", "Codesys", "Motion Control", "Servo / Stepper",
+      "Modbus RTU / TCP", "RS232 / RS485", "Ethernet/IP", "CAN", "MQTT", "IIoT"
+    ],
+    "embedded_and_iot": [
+      "Arduino", "ESP32", "ESP8266", "AVR", "Embedded C/C++", "PlatformIO",
+      "PCB Design", "Data Acquisition (DAQ)", "Piezo Sensors", "Embedded PID", "Node-RED"
+    ],
+    "software_ai_and_security": [
+      "Python", "Django", "Django REST Framework", "FastAPI", "Flutter", "Dart",
+      "SQL", "Git", "Data Analysis", "REST APIs", "TensorFlow", "Machine Learning",
+      "Deep Learning", "Computer Vision", "Next.js", "React", "TypeScript", "JavaScript",
+      "Tailwind CSS", "Three.js", "C/C++", "Cybersecurity", "OWASP", "Linux",
+      "Burp Suite", "Nmap", "Metasploit"
+    ]
+  }
+}
