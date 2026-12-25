@@ -39,17 +39,22 @@ mobin-portfolio-assets/
 │   ├── profile-data.json                      ← نسخه ساختاریافته JSON برای استفاده در سایت‌ها، اسکریپت‌ها و AI
 │   └── github-repositories.md                 ← فهرست دسته‌بندی‌شده مخازن عمومی گیتهاب mobinnet3000
 │
-├── linkedin/                                  ← ۲. پکیج کامل تحول لینکدین + آرشیو قبل از تغییر + حافظه اسکیل‌ها
+├── linkedin/                                  ← ۲. مرکز کامل لینکدین: زمان‌بندی، الگوریتم، اسکیل‌ها، ارتقا و حافظه
+│   ├── README.md                              ← راهنمای سریع و نقشه کامل پوشه لینکدین
+│   ├── posting-schedule-and-algorithm.md      ← کتابچه کامل زمان‌بندی پست‌ها (به وقت تهران)، تقویم هفتگی و الگوریتم ۲۰۲۶
+│   ├── skills-and-mcp-guide.md                ← راهنمای کامل ۱۲ اسکیل نصب‌شده + سرور MCP لینکدین و قوانین ایمنی
 │   ├── LinkedIn_Profile_Upgrade.md            ← نسخه آماده کپی-پیست تمام بخش‌های لینکدین (Headline، About، Experience، Skills و...)
 │   ├── linkedin-baseline-before.md            ← اسنپ‌شات تمیز پروفایل لینکدین قبل از ارتقا (برای مقایسه Before/After)
-│   └── memory/                                ← بسته حافظه اختصاصی ۱۲ اسکیل لینکدین (آماده برای تولید پست و مدیریت محتوا)
-│       ├── story-bank.md                      ← بانک داستان‌ها، پروژه‌های واقعی، دستاوردها و مرزهای NDA
-│       ├── voice-profile.md                   ← پروفایل لحن، ستون‌های محتوایی (۹۰٪ انگلیسی / ۱۰٪ فارسی) و قوانین برند
-│       ├── rubric.md                          ← قالب قوانین ویرایشی و خط قرمزهای نگارشی
-│       ├── profile.md                         ← تنظیمات داور محتوا (Judge) و نگهداری پست‌های برگزیده
-│       ├── choices.md                         ← دفترچه ثبت انتخاب هوک‌های برتر
-│       ├── README.md                          ← راهنمای استفاده از پوشه حافظه لینکدین
-│       └── gold/README.md                     ← راهنمای پوشه پست‌های نهایی تاییدشده
+│   ├── memory/                                ← بسته حافظه اختصاصی ۱۲ اسکیل لینکدین (آماده برای تولید پست و مدیریت محتوا)
+│   │   ├── story-bank.md                      ← بانک داستان‌ها، پروژه‌های واقعی، دستاوردها و مرزهای NDA
+│   │   ├── voice-profile.md                   ← پروفایل لحن، ستون‌های محتوایی (۹۰٪ انگلیسی / ۱۰٪ فارسی) و قوانین برند
+│   │   ├── rubric.md                          ← قالب قوانین ویرایشی و خط قرمزهای نگارشی
+│   │   ├── profile.md                         ← تنظیمات داور محتوا (Judge) و نگهداری پست‌های برگزیده
+│   │   ├── choices.md                         ← دفترچه ثبت انتخاب هوک‌های برتر
+│   │   ├── README.md                          ← راهنمای استفاده از پوشه حافظه لینکدین
+│   │   └── gold/README.md                     ← راهنمای پوشه پست‌های نهایی تاییدشده
+│   ├── skills/                                ← سورس کامل تمام ۱۲ اسکیل نصب‌شده لینکدین (۶۴ فایل، لایسنس MIT)
+│   └── references/                            ← ۱۳ فایل مرجع اصلی الگوریتم، ۲۰ فرمول هوک ۲۰۲۶ و بنچمارک‌ها
 │
 ├── resume/                                    ← ۳. نسخه مستقل رزومه رسمی دوزبانه (فارسی / انگلیسی)
 │   ├── index.html                             ← فایل کامل رزومه دوزبانه (با تم روشن/تیره) برگرفته از mobin.ba3tani.ir
@@ -101,13 +106,15 @@ mobin-portfolio-assets/
 * **[`profile/github-repositories.md`](profile/github-repositories.md)**  
   فهرست مرتب‌شده تمام مخازن عمومی گیتهاب `mobinnet3000` تفکیک‌شده بر اساس استک فنی (TypeScript/JS، Python، Flutter/Dart، C++).
 
-### ۲. پوشه [`linkedin/`](linkedin/) — ارتقای کامل پروفایل و حافظه تولید محتوا
-* **[`linkedin/LinkedIn_Profile_Upgrade.md`](linkedin/LinkedIn_Profile_Upgrade.md)**  
-  پکیج کامل بازنویسی پروفایل لینکدین بر اساس استانداردهای ۲۰۲۶ شامل: کارت امتیاز ۹بخشی (Before → After)، هدلاین ۱۹۷ کاراکتری، بخش About هفت‌مرحله‌ای، ۴ آیتم Featured، متن بازنویسی‌شده ۵ سابقه کاری، تحصیلات، Honors/Publications/Organizations/Languages، ۸ پروژه کلیدی و استراتژی ۵۰ مهارت (با ۳ مهارت پین‌شده برتر).
-* **[`linkedin/linkedin-baseline-before.md`](linkedin/linkedin-baseline-before.md)**  
-  آرشیو تمیز وضعیت پروفایل لینکدین در تاریخ `2026-12-25` قبل از شروع ارتقا (برای ثبت تاریخچه و سنجش رشد).
-* **[`linkedin/memory/`](linkedin/memory/)**  
-  بسته آماده برای اتصال مستقیم به اسکیل‌های لینکدین (`linkedin-post-writer`، `linkedin-humanizer`، `linkedin-content-planner` و...):
+### ۲. پوشه [`linkedin/`](linkedin/) — مرکز عملیات، زمان‌بندی، ۱۲ اسکیل و ارتقای لینکدین
+* **[`linkedin/README.md`](linkedin/README.md)** — نقشه سریع و نقطه ورود همه فایل‌های لینکدین.
+* **[`linkedin/posting-schedule-and-algorithm.md`](linkedin/posting-schedule-and-algorithm.md)** — کتابچه کامل زمان‌بندی پست‌ها به وقت تهران (`IRST`) برای مخاطب اروپا، آمریکا و ایران، تقویم هفتگی آماده، ضرایب فرمت‌ها، قانون ۶۰ دقیقه طلایی، وزن سیگنال‌های `360Brew`، استراتژی کامنت‌گذاری روزانه و چک‌لیست قبل از انتشار.
+* **[`linkedin/skills-and-mcp-guide.md`](linkedin/skills-and-mcp-guide.md)** — راهنمای کامل ۱۲ اسکیل نصب‌شده (با پرامپت‌های آماده)، راهنمای نصب و استفاده از سرور MCP لینکدین و قوانین ایمنی `Rate Limits`.
+* **[`linkedin/LinkedIn_Profile_Upgrade.md`](linkedin/LinkedIn_Profile_Upgrade.md)** — پکیج کامل بازنویسی پروفایل لینکدین بر اساس استانداردهای ۲۰۲۶ شامل: کارت امتیاز ۹بخشی (Before → After)، هدلاین ۱۹۷ کاراکتری، بخش About هفت‌مرحله‌ای، ۴ آیتم Featured، متن بازنویسی‌شده ۵ سابقه کاری، تحصیلات، Honors/Publications/Organizations/Languages، ۸ پروژه کلیدی و استراتژی ۵۰ مهارت (با ۳ مهارت پین‌شده برتر).
+* **[`linkedin/linkedin-baseline-before.md`](linkedin/linkedin-baseline-before.md)** — آرشیو تمیز وضعیت پروفایل لینکدین در تاریخ `2026-12-25` قبل از شروع ارتقا (برای ثبت تاریخچه و سنجش رشد).
+* **[`linkedin/skills/`](linkedin/skills/)** — سورس کامل هر **۱۲ اسکیل نصب‌شده** (`sergebulaev/linkedin-skills`، لایسنس MIT) آماده استفاده در هر سیستم و ایجنت AI.
+* **[`linkedin/references/`](linkedin/references/)** — **۱۳ فایل مرجع تخصصی** شامل قواعد الگوریتم ۲۰۲۶، ۲۰ فرمول هوک (`F1` تا `F20`)، بنچمارک‌ها و قواعد لحن.
+* **[`linkedin/memory/`](linkedin/memory/)** — بسته آماده برای اتصال مستقیم به اسکیل‌های لینکدین:
   * [`story-bank.md`](linkedin/memory/story-bank.md): بانک داده‌ها، پروژه‌های واقعی (Hot Plate هوشمند، تست لرزه‌گیر Piezo+Arduino، مدرن‌سازی PLC/HMI/VFD و...) و قوانین محرمانگی (NDA).
   * [`voice-profile.md`](linkedin/memory/voice-profile.md): اثر انگشت لحن نوشتاری (۹۰٪ انگلیسی / ۱۰٪ فارسی، جذاب و مهندسی، بدون کلیشه‌های AI)، چهار ستون محتوایی و قوانین سخت برند.
   * [`rubric.md`](linkedin/memory/rubric.md)، [`profile.md`](linkedin/memory/profile.md)، [`choices.md`](linkedin/memory/choices.md) و [`gold/README.md`](linkedin/memory/gold/README.md): تنظیمات کنترل کیفیت و نگهداری پست‌های برگزیده.
